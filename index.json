@@ -2,6 +2,14 @@
   "products": {
     "puku-cli": [
       {
+        "slug": "v1.8.72",
+        "title": "Puku CLI v1.8.72",
+        "version": "1.8.72",
+        "product": "puku-cli",
+        "publishedAt": "2026-12-27",
+        "summary": "Redesigned terminal UI, Mermaid diagrams in chat, and safer defaults when approving risky commands."
+      },
+      {
         "slug": "v1.8.66",
         "title": "Puku CLI v1.8.66",
         "version": "1.8.66",
@@ -237,5 +245,5 @@
       }
     ]
   },
-  "lastUpdated": "2026-10-11T16:33:36.238Z"
+  "lastUpdated": "2026-12-27T17:17:48.406Z"
 }
